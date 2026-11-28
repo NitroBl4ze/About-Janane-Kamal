@@ -1,0 +1,850 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <script>
+    document.documentElement.className = 'js';
+    /* failsafe: if scripts never boot, drop the loader and show everything */
+    setTimeout(function () {
+      if (window.__jkBooted) return;
+      var l = document.getElementById('loader'); if (l) l.remove();
+      document.body.classList.remove('is-loading');
+      document.documentElement.className = 'no-js';
+    }, 9000);
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Janane Kamal — Food Technologist &amp; Biotech Grad</title>
+  <meta name="description" content="Janane Kamal — food technologist and B.Tech Biotechnology graduate. R&amp;D at Starizo (India's first IMO-99 &amp; IMO-55), patent for Gracilaria corticata seaweed cookies, award-winning research." />
+  <meta name="theme-color" content="#ff3ea5" />
+  <meta name="author" content="Janane Kamal" />
+
+  <!-- Share previews (WhatsApp, LinkedIn, Instagram DMs, iMessage…).
+       After you deploy, replace og.jpg below with the FULL url, e.g. https://janane.netlify.app/og.jpg -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Janane Kamal — Food Technologist & Biotech Grad" />
+  <meta property="og:description" content="Patented seaweed cookies, India's first IMO-99 & IMO-55, and an unreasonable amount of pink. Come see the lab." />
+  <meta property="og:image" content="og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Janane Kamal — Food Technologist & Biotech Grad" />
+  <meta name="twitter:description" content="Patented seaweed cookies, India's first IMO-99 & IMO-55, and an unreasonable amount of pink." />
+  <meta name="twitter:image" content="og.jpg" />
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&family=Caveat:wght@500;700&family=Shrikhand&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/img/janane-lavender.webp" />
+  <link rel="stylesheet" href="style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Janane Kamal",
+    "alternateName": "Janane K S",
+    "jobTitle": "Food Technologist",
+    "email": "mailto:k.sjaanu04@gmail.com",
+    "alumniOf": "St. Joseph's College of Engineering, Chennai",
+    "address": { "@type": "PostalAddress", "addressRegion": "Tamil Nadu", "addressCountry": "IN" },
+    "sameAs": ["https://www.instagram.com/jaanuuu_ks/"],
+    "knowsAbout": ["Food Technology", "Biotechnology", "Functional Foods", "Starch Derivatives", "Isomalto-oligosaccharides", "Enzymatic Hydrolysis", "HPLC", "Gas Chromatography"]
+  }
+  </script>
+</head>
+<body class="is-loading">
+
+<!-- ============ SVG sprite: hand-drawn stickers ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-cookie" viewBox="0 0 100 100">
+      <path d="M50 6c13 0 20 5 28 12 9 8 15 17 15 31 0 13-4 22-12 30-9 9-18 14-32 14-12 0-22-4-30-12C11 73 6 63 6 50 6 37 11 27 19 19 28 10 37 6 50 6z" fill="#E9B46C"/>
+      <path d="M50 6c13 0 20 5 28 12 9 8 15 17 15 31 0 13-4 22-12 30-9 9-18 14-32 14-12 0-22-4-30-12C11 73 6 63 6 50 6 37 11 27 19 19 28 10 37 6 50 6z" fill="none" stroke="#B9783A" stroke-width="3"/>
+      <ellipse cx="34" cy="32" rx="6" ry="5" fill="#5B3324" transform="rotate(-20 34 32)"/>
+      <ellipse cx="64" cy="28" rx="5" ry="4" fill="#5B3324"/>
+      <ellipse cx="70" cy="58" rx="6" ry="5" fill="#5B3324" transform="rotate(30 70 58)"/>
+      <ellipse cx="40" cy="66" rx="5" ry="6" fill="#5B3324"/>
+      <ellipse cx="52" cy="46" rx="4" ry="3" fill="#5B3324"/>
+      <path d="M24 50l6-3M58 72l7 2M48 22l5 3M78 42l-4 5M30 80l5-4M62 46l4 4" stroke="#3E8B5E" stroke-width="3.2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-gummy" viewBox="0 0 80 104">
+      <g fill="currentColor">
+        <circle cx="24" cy="14" r="8"/><circle cx="56" cy="14" r="8"/>
+        <circle cx="40" cy="30" r="19"/>
+        <ellipse cx="40" cy="68" rx="23" ry="27"/>
+        <circle cx="16" cy="58" r="9"/><circle cx="64" cy="58" r="9"/>
+        <circle cx="25" cy="92" r="10"/><circle cx="55" cy="92" r="10"/>
+      </g>
+      <ellipse cx="31" cy="22" rx="6" ry="4" fill="#fff" opacity=".55"/>
+      <ellipse cx="30" cy="58" rx="5" ry="10" fill="#fff" opacity=".35"/>
+      <circle cx="33" cy="30" r="2.4" fill="#3b1f2b"/><circle cx="47" cy="30" r="2.4" fill="#3b1f2b"/>
+      <path d="M35 37q5 4 10 0" stroke="#3b1f2b" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-dna" viewBox="0 0 60 160">
+      <g stroke-linecap="round" stroke-width="3">
+        <path d="M14 8h32M18 32h24M12 40h36M18 48h24M18 72h24M12 80h36M18 88h24M18 112h24M12 120h36M18 128h24M14 152h32" stroke="#ffd66b"/>
+      </g>
+      <path d="M10 0C10 20 50 20 50 40S10 60 10 80s40 20 40 40-40 20-40 40" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+      <path d="M50 0C50 20 10 20 10 40s40 20 40 40-40 20-40 40 40 20 40 40" fill="none" stroke="#3b1f2b" stroke-width="6" stroke-linecap="round" opacity=".85"/>
+    </symbol>
+    <symbol id="i-petri" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="45" fill="#fff" fill-opacity=".75" stroke="#3b1f2b" stroke-width="3"/>
+      <circle cx="50" cy="50" r="37" fill="#ffe3f1" stroke="#3b1f2b" stroke-width="1.5" stroke-dasharray="3 4"/>
+      <circle cx="38" cy="40" r="7" fill="#ff3ea5"/><circle cx="62" cy="36" r="4" fill="#9fe6c8"/>
+      <circle cx="58" cy="60" r="8" fill="#ffd66b"/><circle cx="36" cy="63" r="4" fill="#ff3ea5"/>
+      <circle cx="48" cy="52" r="3" fill="#9fe6c8"/><circle cx="68" cy="50" r="3" fill="#ff3ea5"/>
+      <path d="M22 30q6-10 16-13" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-strawberry" viewBox="0 0 80 92">
+      <path d="M40 88C18 76 5 54 9 37c4-14 18-17 31-12 13-5 27-2 31 12 4 17-9 39-31 51z" fill="#ff4f7b" stroke="#3b1f2b" stroke-width="3"/>
+      <g fill="#ffe7a0"><ellipse cx="26" cy="42" rx="2" ry="3"/><ellipse cx="40" cy="38" rx="2" ry="3"/><ellipse cx="54" cy="42" rx="2" ry="3"/><ellipse cx="32" cy="56" rx="2" ry="3"/><ellipse cx="48" cy="56" rx="2" ry="3"/><ellipse cx="40" cy="70" rx="2" ry="3"/><ellipse cx="60" cy="54" rx="2" ry="3"/><ellipse cx="20" cy="54" rx="2" ry="3"/></g>
+      <path d="M40 26c-8-2-16-1-20-6 7-2 13 0 16 2-3-5-2-11 4-16 4 6 4 11 2 15 4-3 10-5 17-3-4 5-12 6-19 8z" fill="#4fb07a" stroke="#3b1f2b" stroke-width="2.5" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-microbe" viewBox="0 0 130 70">
+      <path d="M8 24c-6-6 2-12-4-18M6 46c-6 6 2 12-4 18M122 24c6-6-2-12 4-18M124 46c6 6-2 12 4 18" stroke="#3b1f2b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <rect x="14" y="12" width="102" height="46" rx="23" fill="#9fe6c8" stroke="#3b1f2b" stroke-width="3"/>
+      <rect x="26" y="18" width="40" height="8" rx="4" fill="#fff" opacity=".6"/>
+      <circle cx="54" cy="35" r="3.4" fill="#3b1f2b"/><circle cx="76" cy="35" r="3.4" fill="#3b1f2b"/>
+      <path d="M59 43q6 5 12 0" stroke="#3b1f2b" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+      <ellipse cx="46" cy="43" rx="5" ry="3" fill="#ff7cc0" opacity=".7"/><ellipse cx="84" cy="43" rx="5" ry="3" fill="#ff7cc0" opacity=".7"/>
+    </symbol>
+    <symbol id="i-spark" viewBox="0 0 100 100">
+      <path d="M50 0c4 36 14 46 50 50-36 4-46 14-50 50-4-36-14-46-50-50 36-4 46-14 50-50z" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-heart" viewBox="0 0 100 90">
+      <path d="M50 86C20 64 4 48 4 28 4 14 15 4 28 4c10 0 17 5 22 13C55 9 62 4 72 4c13 0 24 10 24 24 0 20-16 36-46 58z" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-flask" viewBox="0 0 80 100">
+      <path d="M29 6h22M33 6v28L11 78c-4 8 2 16 10 16h38c8 0 14-8 10-16L47 34V6" fill="#fff" fill-opacity=".7" stroke="#3b1f2b" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M20 66h40l9 13c3 6-1 12-8 12H19c-7 0-11-6-8-12z" fill="currentColor"/>
+      <circle cx="34" cy="76" r="3" fill="#fff"/><circle cx="46" cy="82" r="2" fill="#fff"/>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 120 60">
+      <path d="M4 10c20 30 60 42 100 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+      <path d="M92 28l14 11-16 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-squiggle" viewBox="0 0 200 20">
+      <path d="M2 12c12-10 22 8 34 0s22-10 34 0 22 8 34 0 22-10 34 0 22 8 34 0 18-6 26-2" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ============ LOADER ============ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__inner">
+    <svg class="loader__flask" viewBox="0 0 160 200" aria-hidden="true">
+      <defs>
+        <clipPath id="flaskClip">
+          <path d="M62 14h36v54l44 88c7 14-3 32-19 32H37c-16 0-26-18-19-32l44-88z"/>
+        </clipPath>
+      </defs>
+      <g clip-path="url(#flaskClip)">
+        <rect x="0" y="0" width="160" height="200" fill="#fff6ec"/>
+        <g id="liquid" transform="translate(0 200)">
+          <path class="loader__wave" d="M0 8c20-10 40 10 60 0s40-10 60 0 40 10 60 0 40-10 60 0 40 10 60 0V220H0z" fill="#ff3ea5"/>
+          <path class="loader__wave loader__wave--b" d="M0 12c20-8 40 8 60 0s40-8 60 0 40 8 60 0 40-8 60 0 40 8 60 0V220H0z" fill="#ff7cc0" opacity=".65"/>
+        </g>
+        <g class="loader__bubbles" fill="#fff">
+          <circle cx="60" cy="190" r="4"/><circle cx="90" cy="196" r="3"/><circle cx="76" cy="200" r="5"/><circle cx="104" cy="192" r="2.5"/><circle cx="50" cy="198" r="2"/>
+        </g>
+      </g>
+      <path d="M56 12h48M62 14v54l-44 88c-7 14 3 32 19 32h86c16 0 26-18 19-32L98 68V14" fill="none" stroke="#3b1f2b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M44 150l14-28" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+    </svg>
+    <p class="loader__count"><span id="loadNum">00</span><small>%</small></p>
+    <p class="loader__msg" id="loadMsg">preheating the oven…</p>
+  </div>
+  <div class="loader__goo"></div>
+</div>
+
+<!-- custom cursor + fx -->
+<div class="cursor" aria-hidden="true"><div class="cursor__dot"></div><div class="cursor__ring"><span class="cursor__label"></span></div></div>
+<canvas class="fx" id="fx" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- scroll test tube -->
+<div class="tube" aria-hidden="true"><div class="tube__glass"><div class="tube__fill" id="tubeFill"></div></div><span class="tube__cap"></span></div>
+
+<a class="skip" href="#about">Skip to content</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav__logo" id="logo" aria-label="Janane Kamal — back to top">jk<span>.</span></a>
+  <nav class="nav__links" aria-label="Sections">
+    <a href="#about">about</a>
+    <a href="#pantry">the pantry</a>
+    <a href="#patent">patent</a>
+    <a href="#research">research</a>
+    <a href="#journey">journey</a>
+    <a href="#awards">awards</a>
+    <a href="#contact">say hi</a>
+  </nav>
+  <div class="nav__right">
+    <button class="btn btn--pill btn--share" data-share type="button" data-cursor="send it!">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 12v7a1 1 0 001 1h14a1 1 0 001-1v-7M12 3v12M7 8l5-5 5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>share</span>
+    </button>
+    <button class="nav__burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Mobile">
+    <a href="#about">about</a>
+    <a href="#pantry">the pantry</a>
+    <a href="#patent">patent</a>
+    <a href="#research">research</a>
+    <a href="#journey">journey</a>
+    <a href="#awards">awards</a>
+    <a href="#gallery">gallery</a>
+    <a href="#contact">say hi</a>
+  </nav>
+  <p class="menu__foot">k.sjaanu04@gmail.com</p>
+</div>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero gingham" id="hero">
+  <div class="hero__stickers" aria-hidden="true">
+    <svg class="stk stk--gummy" data-depth="0.6" style="color:#ff3ea5"><use href="#i-gummy"/></svg>
+    <svg class="stk stk--cookie" data-depth="0.9"><use href="#i-cookie"/></svg>
+    <svg class="stk stk--dna" data-depth="0.4" style="color:#ff3ea5"><use href="#i-dna"/></svg>
+    <svg class="stk stk--petri" data-depth="0.7"><use href="#i-petri"/></svg>
+    <svg class="stk stk--berry" data-depth="1.1"><use href="#i-strawberry"/></svg>
+    <svg class="stk stk--microbe" data-depth="0.5"><use href="#i-microbe"/></svg>
+    <svg class="stk stk--gummy2" data-depth="1" style="color:#9fe6c8"><use href="#i-gummy"/></svg>
+    <svg class="stk stk--spark" data-depth="1.3" style="color:#ffd66b"><use href="#i-spark"/></svg>
+    <svg class="stk stk--spark2" data-depth="0.8" style="color:#ff3ea5"><use href="#i-spark"/></svg>
+  </div>
+
+  <div class="hero__copy">
+    <p class="kicker mono"><span class="dot"></span> food technologist · biotech grad · tamil nadu</p>
+    <h1 class="hero__title" aria-label="Janane Kamal">
+      <span class="hero__hi hand" aria-hidden="true">hi, i'm</span>
+      <span class="hero__name" aria-hidden="true" data-split>Janane</span>
+      <span class="hero__surname" aria-hidden="true">Kamal</span>
+    </h1>
+    <p class="hero__lede">I make food that's kind to your gut — using enzymes, seaweed, a lot of note-taking and an <em>unreasonable</em> amount of pink.</p>
+    <div class="hero__ctas">
+      <a href="#pantry" class="btn btn--hot" data-cursor="yum">peek inside my lab <span aria-hidden="true">→</span></a>
+      <a href="assets/docs/Janane_Kamal_Resume.pdf" class="btn btn--ghost" download data-cursor="CV!">download CV</a>
+    </div>
+    <ul class="hero__chips" aria-label="Highlights">
+      <li><span>🍪</span> patented seaweed cookies</li>
+      <li><span>🧪</span> India's first IMO-99 &amp; IMO-55</li>
+      <li><span>🏆</span> Makeathon 2.0 winner</li>
+    </ul>
+  </div>
+
+  <div class="hero__box-wrap">
+    <div class="dollbox" id="dollbox" data-cursor="that's me">
+      <div class="dollbox__top">
+        <span class="dollbox__brand">Janane</span>
+        <span class="dollbox__sub mono">food scientist edition</span>
+      </div>
+      <div class="dollbox__window">
+        <img src="assets/img/janane-lavender.webp" width="975" height="1300" alt="Janane Kamal smiling, in a lavender kurta" />
+        <span class="dollbox__shine"></span>
+      </div>
+      <div class="dollbox__side mono" aria-hidden="true">LAB COAT &amp; COOKIES INCLUDED ✿ AGES 3+</div>
+      <div class="dollbox__bottom">
+        <span class="mono">accessories: pipette · petri dish · cookie cutter · HPLC</span>
+        <span class="mono small">(HPLC sold separately)</span>
+      </div>
+      <div class="dollbox__burst"><span>now<br/>with a<br/><b>patent!</b></span></div>
+    </div>
+    <p class="hero__note hand" aria-hidden="true">
+      that's me!!
+      <svg class="hero__note-arrow"><use href="#i-arrow"/></svg>
+    </p>
+  </div>
+
+  <a href="#about" class="scrollcue" aria-label="Scroll down">
+    <span class="scrollcue__spoon" aria-hidden="true"></span>
+    <span class="mono">scroll to stir</span>
+  </a>
+  <div class="drip" data-color="var(--cream)"></div>
+</section>
+
+<!-- ============ RIBBONS ============ -->
+<div class="ribbons" aria-hidden="true">
+  <div class="ribbon ribbon--a"><div class="ribbon__track" data-dir="-1">
+    <span>first-in-india IMO-99</span><i>✿</i><span>patent no. 202541010190 A</span><i>✿</i><span>makeathon winner</span><i>✿</i><span>best student '24–25</span><i>✿</i><span>gut-health nerd</span><i>✿</i>
+  </div></div>
+  <div class="ribbon ribbon--b"><div class="ribbon__track" data-dir="1">
+    <span>enzymes</span><i>●</i><span>seaweed</span><i>●</i><span>millets</span><i>●</i><span>HPLC</span><i>●</i><span>probiotics</span><i>●</i><span>pilot plants</span><i>●</i><span>sprinkles</span><i>●</i>
+  </div></div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="notebook">
+    <div class="notebook__holes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <header class="sec-head">
+      <p class="sec-tag mono">experiment 01 — the scientist</p>
+      <h2 class="sec-title" data-reveal>Hi, it's me <span class="hand sec-aside">(the one in pink)</span></h2>
+    </header>
+
+    <div class="about__grid">
+      <figure class="polaroid polaroid--about" data-reveal-pop>
+        <span class="tape tape--tl" aria-hidden="true"></span>
+        <span class="tape tape--br" aria-hidden="true"></span>
+        <img src="assets/img/janane-beach.webp" width="900" height="1200" alt="Janane at the beach, smiling, wind in her hair" loading="lazy" />
+        <figcaption class="hand">beach day, brain still in the lab</figcaption>
+      </figure>
+
+      <div class="about__text">
+        <p class="big" data-words>I'm Janane — a B.Tech Biotechnology grad from St. Joseph's College of Engineering, Chennai, who walked into microbiology and came out a <mark class="mk">food person</mark>.</p>
+        <p data-words>Most recently I was an R&amp;D Executive at <b>Starizo</b>, where I worked on <mark class="mk">India's first IMO-99 and IMO-55</mark> — prebiotic fibres that start life as plain starch — plus rice syrups, plant proteins and maltodextrin, all the way from bench to pilot scale.</p>
+        <p data-words>Before that, I put seaweed in a cookie and it turned into a <mark class="mk">patent</mark>. My happy place is somewhere between a pilot plant and a baking tray: formulating, testing, scaling up — and writing every single number down.</p>
+
+        <ul class="labnotes">
+          <li><span class="mono">obsessed with</span> gut health, clean labels, seaweed</li>
+          <li><span class="mono">fluent in</span> HPLC, GC, proximate analysis</li>
+          <li><span class="mono">based in</span> Tamil Nadu, India</li>
+          <li><span class="mono">find me</span> <a href="https://www.instagram.com/jaanuuu_ks/" target="_blank" rel="noopener">@jaanuuu_ks</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b data-count="1">0</b><span>patent<br/>to my name</span></div>
+      <div class="stat"><b data-count="7">0</b><span>products taken<br/>bench → pilot</span></div>
+      <div class="stat"><b data-count="4">0</b><span>industry<br/>internships</span></div>
+      <div class="stat"><b data-count="4">0</b><span>awards &amp;<br/>prizes</span></div>
+    </div>
+  </div>
+  <div class="drip" data-color="var(--blush)"></div>
+</section>
+
+<!-- ============ PANTRY / EXPERIENCE ============ -->
+<section class="pantry" id="pantry">
+  <header class="sec-head sec-head--center">
+    <p class="sec-tag mono">experiment 02 — the pantry</p>
+    <h2 class="sec-title" data-reveal>Stuff I made at Starizo</h2>
+    <p class="sec-sub">R&amp;D Executive · Virudhachalam, Tamil Nadu · May – Oct 2026 · <span class="hand">tap a jar ↓</span></p>
+  </header>
+
+  <div class="shelf-wrap">
+    <div class="shelf" role="list">
+      <button class="jar jar--tall" role="listitem" data-jar="0" style="--liq:#ffd66b" data-cursor="open">
+        <span class="jar__lid"></span><span class="jar__body"><span class="jar__liq"></span><span class="jar__label"><b>IMO-99</b><i>prebiotic</i></span></span>
+        <span class="jar__seal">1st in<br/>India</span>
+      </button>
+      <button class="jar jar--tall" role="listitem" data-jar="1" style="--liq:#ffb6da" data-cursor="open">
+        <span class="jar__lid"></span><span class="jar__body"><span class="jar__liq"></span><span class="jar__label"><b>IMO-55</b><i>prebiotic</i></span></span>
+        <span class="jar__seal">1st in<br/>India</span>
+      </button>
+      <button class="jar jar--bottle" role="listitem" data-jar="2" style="--liq:#f0b45b" data-cursor="open">
+        <span class="jar__lid"></span><span class="jar__body"><span class="jar__liq"></span><span class="jar__label"><b>Rice glucose</b><i>syrup</i></span></span>
+      </button>
+      <button class="jar jar--bottle" role="listitem" data-jar="3" style="--liq:#fff1c2" data-cursor="open">
+        <span class="jar__lid"></span><span class="jar__body"><span class="jar__liq"></span><span class="jar__label"><b>Clarified</b><i>rice syrup</i></span></span>
+      </button>
+      <button class="jar jar--tub" role="listitem" data-jar="4" style="--liq:#c9b6ff" data-cursor="open">
+        <span class="jar__lid"></span><span class="jar__body"><span class="jar__liq jar__liq--powder"></span><span class="jar__label"><b>Protein</b><i>concentrate</i></span></span>
+      </button>
+      <button class="jar jar--tub" role="listitem" data-jar="5" style="--liq:#9fe6c8" data-cursor="open">
+        <span class="jar__lid"></span><span class="jar__body"><span class="jar__liq jar__liq--powder"></span><span class="jar__label"><b>Protein</b><i>hydrolysate</i></span></span>
+      </button>
+      <button class="jar jar--sack" role="listitem" data-jar="6" style="--liq:#fff" data-cursor="open">
+        <span class="jar__lid"></span><span class="jar__body"><span class="jar__liq jar__liq--powder"></span><span class="jar__label"><b>Malto-</b><i>dextrin</i></span></span>
+      </button>
+    </div>
+    <div class="shelf__plank" aria-hidden="true"></div>
+  </div>
+
+  <div class="pantry__bottom">
+    <article class="jarcard" id="jarcard" aria-live="polite">
+      <p class="mono jarcard__tag" id="jarTag">specimen 01 / 07</p>
+      <h3 id="jarTitle">IMO-99</h3>
+      <p id="jarText">Isomalto-oligosaccharide — a prebiotic fibre made by enzymatically re-arranging starch. Mildly sweet, gentle on blood sugar, and a treat for your gut bacteria. Developed for the first time in India.</p>
+    </article>
+
+    <article class="recipe">
+      <p class="mono recipe__tag">method · what the job actually looked like</p>
+      <ol class="recipe__steps">
+        <li><b>Pioneered</b> the first-in-India development of IMO-99 and IMO-55 and optimised the rest of the shelf for plant-based applications.</li>
+        <li><b>Tuned</b> texture, viscosity and shelf-stability for functional food product lines.</li>
+        <li><b>Ran pilot-scale production</b>, watching every manufacturing parameter so each batch matched the last.</li>
+        <li><b>Kept the lab honest</b> — formulation logs, technical documentation and proximate-analysis tracking.</li>
+      </ol>
+      <a class="link-pill" href="https://drive.google.com/file/d/1Eo9DD93JBKGOBUPgGPi6U89Xetg3fe5j/view?usp=sharing" target="_blank" rel="noopener">experience certificate ↗</a>
+    </article>
+  </div>
+  <div class="drip" data-color="var(--blush)"></div>
+</section>
+
+<!-- ============ PATENT ============ -->
+<section class="patent gingham gingham--mint" id="patent">
+  <header class="sec-head sec-head--center">
+    <p class="sec-tag mono">experiment 03 — the patent</p>
+    <h2 class="sec-title" data-reveal>The cookie that got a patent</h2>
+    <p class="sec-sub">Millet flour + <i>Gracilaria corticata</i> (a red seaweed) = a gluten-free, high-fibre snack built for your gut. <span class="hand">go on, take a bite.</span></p>
+  </header>
+
+  <div class="patent__grid">
+    <div class="biteplate">
+      <div class="platewrap">
+      <div class="plate" aria-hidden="true"></div>
+      <button class="bigcookie" id="bigcookie" type="button" aria-label="Take a bite of the cookie" data-cursor="bite!">
+        <svg viewBox="0 0 100 100">
+          <defs><mask id="biteMask"><rect width="100" height="100" fill="#fff"/><g id="bites"></g></mask></defs>
+          <g mask="url(#biteMask)"><use href="#i-cookie"/></g>
+        </svg>
+      </button>
+      <div class="stamp" id="stamp" aria-live="polite">
+        <span class="mono">indian patent office</span>
+        <b>202541010190 A</b>
+        <span class="mono">published · 21 feb 2025</span>
+      </div>
+      </div>
+      <p class="bitecount mono" id="biteCount">bites taken: 0 / 4</p>
+      <button class="link-pill link-pill--ghost" id="rebake" type="button" hidden>bake another ↺</button>
+    </div>
+
+    <div class="patent__info">
+      <article class="indexcard">
+        <p class="indexcard__title hand">secret recipe <span>(well… not anymore, it's published)</span></p>
+        <ul class="ingredients" id="ingredients">
+          <li><label><input type="checkbox" /> <span>2 cups millet flour</span></label></li>
+          <li><label><input type="checkbox" /> <span>¼ cup <i>Gracilaria corticata</i> extract</span></label></li>
+          <li><label><input type="checkbox" /> <span>1 cup unsalted butter</span></label></li>
+          <li><label><input type="checkbox" /> <span>brown + granulated sugar</span></label></li>
+          <li><label><input type="checkbox" /> <span>1 egg, a splash of vanilla</span></label></li>
+          <li><label><input type="checkbox" /> <span>air-fry till golden brown</span></label></li>
+        </ul>
+        <p class="indexcard__done hand" id="recipeDone" aria-live="polite"></p>
+      </article>
+
+      <dl class="factsheet">
+        <div><dt class="mono">application no.</dt><dd>202541010190 A</dd></div>
+        <div><dt class="mono">filed</dt><dd>07 Feb 2025</dd></div>
+        <div><dt class="mono">published</dt><dd>21 Feb 2025 · Patent Office Journal 08/2025</dd></div>
+        <div><dt class="mono">inventors</dt><dd>Janane K S, Amsapraba A P, Dr. Baskar G</dd></div>
+        <div><dt class="mono">why it matters</dt><dd>low grease, high fibre, low energy — a snack designed with diabetic and heart-health diets in mind.</dd></div>
+      </dl>
+      <div class="patent__ctas">
+        <a class="btn btn--hot" href="assets/docs/Patent_202541010190A.pdf" target="_blank" rel="noopener">read the publication ↗</a>
+        <a class="btn btn--ghost" href="https://drive.google.com/file/d/158VQdCU-rbLwBycaQ5F09_tXL-y4eIWw/view?usp=sharing" target="_blank" rel="noopener">patent certificate ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <aside class="travelled">
+    <figure class="polaroid polaroid--stall" data-reveal-pop>
+      <span class="tape tape--tc" aria-hidden="true"></span>
+      <img src="assets/img/srishti-stall.webp" width="554" height="1200" alt="Janane at her project stall at SRISHTI 2025 with cookies on the table" loading="lazy" />
+      <figcaption class="hand">my cookie stall ♡</figcaption>
+    </figure>
+    <div class="travelled__text">
+      <p class="mono">and then it went on tour</p>
+      <h3>SRISHTI 2025 · Kottayam</h3>
+      <p>We took the cookies — and their gummy cousins — to the 11th National Level Technical Project Exhibition at Saintgits College of Engineering, Kerala, as <i>“Innovative Gracilaria corticata infused cookies and gummies: a nutritious, gluten-free and functional snack revolution.”</i></p>
+      <button class="link-pill" type="button" data-open-cert="cert-srishti">see certificate</button>
+    </div>
+  </aside>
+  <div class="drip" data-color="var(--mintbg)"></div>
+</section>
+
+<!-- ============ RESEARCH / PUBLICATIONS ============ -->
+<section class="research" id="research">
+  <header class="sec-head">
+    <p class="sec-tag mono">experiment 04 — lab notes</p>
+    <h2 class="sec-title" data-reveal>Research &amp; publications</h2>
+    <p class="sec-sub">Things I've published, presented, built and cultured. <span class="hand">hover to let them grow</span></p>
+  </header>
+
+  <div class="specimens">
+    <article class="specimen" data-tilt>
+      <div class="specimen__dish" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <p class="mono specimen__id">JK-001 · patent publication · 2025</p>
+      <h3>Gracilaria corticata infused cookies &amp; their preparation method</h3>
+      <p>Published in The Patent Office Journal (India), issue 08/2025. Millet + red seaweed, air-fried, gluten-free.</p>
+      <a class="link-pill" href="assets/docs/Patent_202541010190A.pdf" target="_blank" rel="noopener">read PDF ↗</a>
+    </article>
+
+    <article class="specimen" data-tilt>
+      <div class="specimen__dish" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <p class="mono specimen__id">JK-002 · paper presentation · oct 2024</p>
+      <h3>2nd Prize — International Conference on Fungal Applications</h3>
+      <p>“Recent Trends on Fungal Applications in Agriculture, Industry &amp; Biomedical Process”, Madurai Kamaraj University with the Mycological Society of India.</p>
+      <button class="link-pill" type="button" data-open-cert="cert-mku-paper">certificate</button>
+    </article>
+
+    <article class="specimen" data-tilt>
+      <div class="specimen__dish" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <p class="mono specimen__id">JK-003 · dissertation · 2026</p>
+      <h3>Secondary metabolites from endophytic fungi</h3>
+      <p>Isolation, purification, characterisation and applications — carried out at AviGen BioTech Pvt Ltd under technical supervision.</p>
+      <a class="link-pill" href="https://drive.google.com/file/d/1iGnuZQ8adjtaC4pXNZi9e13tOfjVPkXe/view?usp=sharing" target="_blank" rel="noopener">certificate ↗</a>
+    </article>
+
+    <article class="specimen" data-tilt>
+      <div class="specimen__dish" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <p class="mono specimen__id">JK-004 · hardware hackathon · makeathon 2.0</p>
+      <h3>Antimicrobial zinc-oxide nanoparticle wound dressing</h3>
+      <p>Built with team <b>Hack2Cure</b> at St. Joseph's College of Engineering — and took 1st prize (₹10,000).</p>
+      <a class="link-pill" href="https://drive.google.com/file/d/17oyvneZonTBy9OVrZSUNn123ZU7OsqiV/view?usp=sharing" target="_blank" rel="noopener">certificate ↗</a>
+    </article>
+
+    <article class="specimen" data-tilt>
+      <div class="specimen__dish" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <p class="mono specimen__id">JK-005 · project exhibition · feb 2025</p>
+      <h3>Seaweed cookies &amp; gummies: a functional snack revolution</h3>
+      <p>Exhibited at SRISHTI 2025, 11th national-level technical project exhibition, Saintgits College of Engineering, Kottayam.</p>
+      <button class="link-pill" type="button" data-open-cert="cert-srishti">certificate</button>
+    </article>
+
+    <article class="specimen" data-tilt>
+      <div class="specimen__dish" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <p class="mono specimen__id">JK-006 · independent r&amp;d</p>
+      <h3>Functional foods, made from scratch</h3>
+      <p>Probiotic juices, gut-health gummies and clean-label snacks — developed and tested on my own time, because I couldn't not.</p>
+      <span class="specimen__foods" aria-hidden="true">🧃 🍬 🥨</span>
+    </article>
+  </div>
+  <div class="drip" data-color="var(--cream)"></div>
+</section>
+
+<!-- ============ JOURNEY (conveyor) ============ -->
+<section class="journey" id="journey">
+  <div class="journey__pin">
+    <header class="sec-head journey__head">
+      <p class="sec-tag mono">experiment 05 — the process line</p>
+      <h2 class="sec-title" data-reveal>How I got here</h2>
+      <p class="sec-sub hand journey__hint">keep scrolling, the belt's moving →</p>
+    </header>
+
+    <div class="belt">
+      <div class="belt__track" id="beltTrack">
+        <article class="tray">
+          <p class="mono tray__date">oct 2022</p>
+          <h3>Started B.Tech Biotechnology</h3>
+          <p>St. Joseph's College of Engineering, Chennai. Hands-on training at Bio Neem Tech Park along the way.</p>
+          <span class="tray__tag">education</span>
+        </article>
+        <article class="tray">
+          <p class="mono tray__date">jun – jul 2024</p>
+          <h3>BioNome</h3>
+          <p>15-day Bioinformatics Industrial Internship — my first taste of computational biology tools.</p>
+          <button class="tray__tag tray__tag--btn" type="button" data-open-cert="cert-bionome">internship · certificate</button>
+        </article>
+        <article class="tray">
+          <p class="mono tray__date">aug – sep 2024</p>
+          <h3>Bioneemtec India</h3>
+          <p>R&amp;D department internship at Golden Jubilee Biotech Park, Chennai — GC, bacterial staining, distillation.</p>
+          <button class="tray__tag tray__tag--btn" type="button" data-open-cert="cert-bioneemtec">internship · certificate</button>
+        </article>
+        <article class="tray tray--pink">
+          <p class="mono tray__date">oct 2024</p>
+          <h3>Double win at MKU</h3>
+          <p>1st prize in the quiz and 2nd in paper presentation at the international conference on fungal applications.</p>
+          <span class="tray__tag">awards</span>
+        </article>
+        <article class="tray tray--pink">
+          <p class="mono tray__date">feb 2025</p>
+          <h3>Patent filed &amp; published</h3>
+          <p>Filed 7 Feb, published 21 Feb. The seaweed cookie is officially on the record.</p>
+          <span class="tray__tag">patent</span>
+        </article>
+        <article class="tray">
+          <p class="mono tray__date">feb 2025</p>
+          <h3>SRISHTI 2025, Kerala</h3>
+          <p>Took the cookies and gummies to a national project exhibition at Saintgits, Kottayam.</p>
+          <span class="tray__tag">exhibition</span>
+        </article>
+        <article class="tray">
+          <p class="mono tray__date">2024 – 25</p>
+          <h3>Best Student Award</h3>
+          <p>From the Microbiologists Society, India — supported by HiMedia Laboratories.</p>
+          <button class="tray__tag tray__tag--btn" type="button" data-open-cert="cert-best-student">award · certificate</button>
+        </article>
+        <article class="tray">
+          <p class="mono tray__date">jun – jul 2025</p>
+          <h3>NLC India Limited</h3>
+          <p>Microbiological examination of drinking water and soil at the Centre for Applied Research &amp; Development, Neyveli.</p>
+          <a class="tray__tag tray__tag--btn" href="https://drive.google.com/file/d/1w7IYknmsDeQhGk-uKZm15HmRFvpdJDgr/view?usp=sharing" target="_blank" rel="noopener">internship · certificate ↗</a>
+        </article>
+        <article class="tray">
+          <p class="mono tray__date">jan – mar 2026</p>
+          <h3>AviGen BioTech</h3>
+          <p>Dissertation on secondary metabolites from endophytic fungi — isolate, purify, characterise, apply.</p>
+          <a class="tray__tag tray__tag--btn" href="https://drive.google.com/file/d/1iGnuZQ8adjtaC4pXNZi9e13tOfjVPkXe/view?usp=sharing" target="_blank" rel="noopener">dissertation · certificate ↗</a>
+        </article>
+        <article class="tray tray--pink">
+          <p class="mono tray__date">may 2026</p>
+          <h3>Graduated 🎓</h3>
+          <p>B.Tech Biotechnology, done. Straight into industry.</p>
+          <span class="tray__tag">education</span>
+        </article>
+        <article class="tray tray--pink">
+          <p class="mono tray__date">may – oct 2026</p>
+          <h3>R&amp;D Executive, Starizo</h3>
+          <p>India's first IMO-99 &amp; IMO-55, rice syrups, plant proteins, maltodextrin — bench to pilot.</p>
+          <span class="tray__tag">industry</span>
+        </article>
+        <article class="tray tray--next">
+          <p class="mono tray__date">next</p>
+          <h3>Your lab?</h3>
+          <p>I'd love to hear what you're cooking up.</p>
+          <a class="tray__tag tray__tag--btn" href="#contact">say hi →</a>
+        </article>
+      </div>
+      <div class="belt__rail" aria-hidden="true">
+        <div class="belt__rollers"></div>
+        <svg class="belt__cookie" id="beltCookie"><use href="#i-cookie"/></svg>
+      </div>
+    </div>
+  </div>
+  <div class="drip" data-color="var(--cream)"></div>
+</section>
+
+<!-- ============ AWARDS + CERTIFICATES ============ -->
+<section class="awards gingham" id="awards">
+  <header class="sec-head sec-head--center">
+    <p class="sec-tag mono">experiment 06 — the trophy shelf</p>
+    <h2 class="sec-title" data-reveal>Shiny things</h2>
+    <p class="sec-sub">Peel a sticker to see the proof. <span class="hand">(every single one's real)</span></p>
+  </header>
+
+  <div class="stickers">
+    <button class="sticker sticker--1" type="button" data-open-cert="cert-mku-quiz" data-cursor="peel">
+      <span class="sticker__rank">1st</span>
+      <span class="sticker__what">Quiz Competition</span>
+      <span class="sticker__where mono">Madurai Kamaraj University · Oct 2024</span>
+    </button>
+    <button class="sticker sticker--2" type="button" data-open-cert="cert-mku-paper" data-cursor="peel">
+      <span class="sticker__rank">2nd</span>
+      <span class="sticker__what">Paper Presentation</span>
+      <span class="sticker__where mono">Intl. Conference on Fungal Applications</span>
+    </button>
+    <a class="sticker sticker--3" href="https://drive.google.com/file/d/17oyvneZonTBy9OVrZSUNn123ZU7OsqiV/view?usp=sharing" target="_blank" rel="noopener" data-cursor="peel">
+      <span class="sticker__rank">1st</span>
+      <span class="sticker__what">Makeathon 2.0 · ₹10k</span>
+      <span class="sticker__where mono">Team Hack2Cure · St. Joseph's</span>
+    </a>
+    <button class="sticker sticker--4" type="button" data-open-cert="cert-best-student" data-cursor="peel">
+      <span class="sticker__rank">★</span>
+      <span class="sticker__what">Best Student 2024–25</span>
+      <span class="sticker__where mono">Microbiologists Society, India</span>
+    </button>
+  </div>
+
+  <div class="recipebox">
+    <div class="recipebox__tabs" role="group" aria-label="Filter certificates">
+      <button type="button" class="tab is-on" data-filter="all" aria-pressed="true">all</button>
+      <button type="button" class="tab" data-filter="award" aria-pressed="false">awards</button>
+      <button type="button" class="tab" data-filter="intern" aria-pressed="false">internships &amp; work</button>
+      <button type="button" class="tab" data-filter="research" aria-pressed="false">research</button>
+    </div>
+    <div class="certs" id="certs">
+      <button type="button" class="cert" data-cat="award" data-cert="cert-mku-quiz" data-src="assets/img/cert-mku-quiz.webp" data-title="1st Prize — Quiz Competition" data-sub="Madurai Kamaraj University × Mycological Society of India · Oct 2024">
+        <img src="assets/img/cert-mku-quiz.webp" alt="" loading="lazy" width="1075" height="760" /><span>1st · Quiz</span></button>
+      <button type="button" class="cert" data-cat="award research" data-cert="cert-mku-paper" data-src="assets/img/cert-mku-paper.webp" data-title="2nd Prize — Paper Presentation" data-sub="International Conference on Fungal Applications, Madurai Kamaraj University · Oct 2024">
+        <img src="assets/img/cert-mku-paper.webp" alt="" loading="lazy" width="1075" height="776" /><span>2nd · Paper</span></button>
+      <button type="button" class="cert" data-cat="award" data-cert="cert-best-student" data-src="assets/img/cert-best-student.webp" data-title="Best Student Award 2024–25" data-sub="Microbiologists Society, India · with HiMedia Laboratories">
+        <img src="assets/img/cert-best-student.webp" alt="" loading="lazy" width="1293" height="860" /><span>Best Student</span></button>
+      <button type="button" class="cert" data-cat="research" data-cert="patent-entry" data-src="assets/img/patent-entry.webp" data-title="Patent Application Publication" data-sub="No. 202541010190 A · The Patent Office Journal 08/2025 · 21 Feb 2025">
+        <img src="assets/img/patent-entry.webp" alt="" loading="lazy" width="1016" height="658" /><span>Patent</span></button>
+      <button type="button" class="cert" data-cat="research" data-cert="cert-srishti" data-src="assets/img/cert-srishti.webp" data-title="SRISHTI 2025 — Project Exhibition" data-sub="Saintgits College of Engineering, Kottayam · 24–25 Feb 2025">
+        <img src="assets/img/cert-srishti.webp" alt="" loading="lazy" width="644" height="864" /><span>SRISHTI '25</span></button>
+      <button type="button" class="cert" data-cat="intern" data-cert="cert-bionome" data-src="assets/img/cert-bionome.webp" data-title="Bioinformatics Industrial Internship" data-sub="BioNome, Bengaluru · 25 Jun – 10 Jul 2024">
+        <img src="assets/img/cert-bionome.webp" alt="" loading="lazy" width="1075" height="768" /><span>BioNome</span></button>
+      <button type="button" class="cert" data-cat="intern" data-cert="cert-bioneemtec" data-src="assets/img/cert-bioneemtec.webp" data-title="R&amp;D Internship" data-sub="Bioneemtec India Pvt Ltd, Chennai · 31 Aug – 17 Sep 2024">
+        <img src="assets/img/cert-bioneemtec.webp" alt="" loading="lazy" width="874" height="1075" /><span>Bioneemtec</span></button>
+      <a class="cert cert--drive" data-cat="intern" href="https://drive.google.com/file/d/1Eo9DD93JBKGOBUPgGPi6U89Xetg3fe5j/view?usp=sharing" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-flask" style="color:#ffd66b"/></svg><span>Starizo · R&amp;D ↗</span></a>
+      <a class="cert cert--drive" data-cat="intern" href="https://drive.google.com/file/d/1w7IYknmsDeQhGk-uKZm15HmRFvpdJDgr/view?usp=sharing" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-petri"/></svg><span>NLC India ↗</span></a>
+      <a class="cert cert--drive" data-cat="intern research" href="https://drive.google.com/file/d/1iGnuZQ8adjtaC4pXNZi9e13tOfjVPkXe/view?usp=sharing" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-microbe"/></svg><span>AviGen BioTech ↗</span></a>
+      <a class="cert cert--drive" data-cat="award research" href="https://drive.google.com/file/d/17oyvneZonTBy9OVrZSUNn123ZU7OsqiV/view?usp=sharing" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-spark" style="color:#ff3ea5"/></svg><span>Makeathon 2.0 ↗</span></a>
+    </div>
+  </div>
+  <div class="drip" data-color="var(--gingham-base)"></div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery" id="gallery">
+  <header class="sec-head">
+    <p class="sec-tag mono">experiment 07 — off the bench</p>
+    <h2 class="sec-title" data-reveal>Field photos</h2>
+    <p class="sec-sub"><span class="hand only-fine">drag them around, i don't mind a messy desk</span><span class="hand only-touch">swipe through →</span></p>
+  </header>
+
+  <div class="board" id="board">
+    <figure class="pol" style="--x:4%;--y:6%;--r:-6deg">
+      <img src="assets/img/makeathon-prize.webp" alt="Janane receiving a prize envelope at St. Joseph's College of Engineering, with her teammate and faculty" loading="lazy" width="1280" height="853" />
+      <figcaption class="hand">prize day at St. Joseph's — best envelope ever</figcaption>
+    </figure>
+    <figure class="pol" style="--x:38%;--y:2%;--r:4deg">
+      <img src="assets/img/hackathon-team.webp" alt="Janane with her hackathon team at a desk with laptops and petri dishes" loading="lazy" width="1200" height="1200" />
+      <figcaption class="hand">hackathon mode: petri dishes next to laptops</figcaption>
+    </figure>
+    <figure class="pol pol--tall" style="--x:66%;--y:0%;--r:-3deg">
+      <img src="assets/img/srishti-venue.webp" alt="SRISHTI 2025 banner at Saintgits College of Engineering, Kottayam" loading="lazy" width="554" height="1200" />
+      <figcaption class="hand">SRISHTI '25, Saintgits</figcaption>
+    </figure>
+    <figure class="pol" style="--x:6%;--y:52%;--r:3deg">
+      <img src="assets/img/with-teammate.webp" alt="Janane with her teammate during a judging round" loading="lazy" width="1280" height="853" />
+      <figcaption class="hand">waiting for the judges like…</figcaption>
+    </figure>
+    <figure class="pol" style="--x:40%;--y:52%;--r:-5deg">
+      <img src="assets/img/hackathon-lab.webp" alt="Students brainstorming around a lab desk at a hackathon" loading="lazy" width="1200" height="1200" />
+      <figcaption class="hand">brainstorm o'clock</figcaption>
+    </figure>
+    <figure class="pol pol--tall" style="--x:82%;--y:40%;--r:5deg">
+      <img src="assets/img/janane-saree.webp" alt="Janane in a purple silk saree, taking a mirror selfie" loading="lazy" width="676" height="1200" />
+      <figcaption class="hand">off duty ✿</figcaption>
+    </figure>
+  </div>
+  <div class="drip" data-color="var(--cream)"></div>
+</section>
+
+<!-- ============ SKILLS (nutrition label) ============ -->
+<section class="skills gingham gingham--soft" id="skills">
+  <header class="sec-head sec-head--center">
+    <p class="sec-tag mono">experiment 08 — what's inside</p>
+    <h2 class="sec-title" data-reveal>Skill facts</h2>
+  </header>
+
+  <div class="skills__grid">
+    <div class="nutri" data-reveal-pop>
+      <h3 class="nutri__title">Nutrition Facts</h3>
+      <p class="nutri__serv"><span>Serving size</span><b>1 Janane</b></p>
+      <p class="nutri__serv nutri__serv--thin"><span>Servings per project</span><b>as many as you need</b></p>
+      <div class="nutri__bar"></div>
+      <p class="nutri__sec"><b>Domain expertise</b></p>
+      <ul class="nutri__list">
+        <li><span>Product formulation</span><i></i></li>
+        <li><span>Pilot-scale production</span><i></i></li>
+        <li><span>Functional foods</span><i></i></li>
+        <li><span>Plant-based proteins</span><i></i></li>
+        <li><span>Enzymatic hydrolysis</span><i></i></li>
+        <li><span>Starch derivatives (IMO)</span><i></i></li>
+      </ul>
+      <div class="nutri__bar nutri__bar--mid"></div>
+      <p class="nutri__sec"><b>Lab &amp; analysis</b></p>
+      <ul class="nutri__list">
+        <li><span>Proximate analysis</span><i></i></li>
+        <li><span>HPLC</span><i></i></li>
+        <li><span>Gas chromatography (GC)</span><i></i></li>
+        <li><span>Vacuum evaporator operation</span><i></i></li>
+        <li><span>Microbiological examination</span><i></i></li>
+        <li><span>Bioinformatics tools</span><i></i></li>
+      </ul>
+      <div class="nutri__bar"></div>
+      <p class="nutri__ing"><b>INGREDIENTS:</b> biotechnology degree, millet flour, red seaweed, enzymes, curiosity, very neat lab notebooks, a lot of pink. <b>CONTAINS:</b> 0% boring. <b>MAY CONTAIN:</b> traces of cookie.</p>
+    </div>
+
+    <div class="cooking">
+      <p class="mono">currently cooking</p>
+      <h3>Snacks that do something</h3>
+      <div class="cooking__items">
+        <div class="cook-item" data-cursor="sip">
+          <div class="cook-item__art cook-item__art--juice" aria-hidden="true"><span></span></div>
+          <b>probiotic juices</b><span>live cultures, real fruit</span>
+        </div>
+        <div class="cook-item" data-cursor="chew">
+          <div class="cook-item__art cook-item__art--gummy" aria-hidden="true"><svg style="color:#ff7cc0"><use href="#i-gummy"/></svg></div>
+          <b>gut-health gummies</b><span>chewy + functional</span>
+        </div>
+        <div class="cook-item" data-cursor="crunch">
+          <div class="cook-item__art cook-item__art--snack" aria-hidden="true"><svg><use href="#i-cookie"/></svg></div>
+          <b>clean-label snacks</b><span>ingredients you can read</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="drip" data-color="var(--gingham-soft)"></div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="contact__inner">
+    <p class="sec-tag mono">final step — serve warm</p>
+    <h2 class="contact__title" data-reveal>Let's cook up<br/>something <span class="contact__heart"><svg><use href="#i-heart"/></svg></span></h2>
+    <p class="contact__lede">R&amp;D roles, food-tech collabs, research ideas, or just to say you liked the cookie — my inbox is open.</p>
+
+    <button class="mailbig" id="mailbig" type="button" data-email="k.sjaanu04@gmail.com" data-cursor="copy!">
+      <span class="mailbig__text">k.sjaanu04@gmail.com</span>
+      <span class="mailbig__hint mono">tap to copy</span>
+    </button>
+
+    <div class="contact__row">
+      <a class="btn btn--cream" href="mailto:k.sjaanu04@gmail.com?subject=Hi%20Janane!">open mail app ✉</a>
+      <a class="btn btn--cream" href="https://www.instagram.com/jaanuuu_ks/" target="_blank" rel="noopener">instagram @jaanuuu_ks</a>
+      <a class="btn btn--cream" href="assets/docs/Janane_Kamal_Resume.pdf" download>CV (pdf)</a>
+      <button class="btn btn--cream" type="button" data-share>share this portfolio</button>
+    </div>
+  </div>
+
+  <footer class="foot">
+    <p>handmade with pipettes, pink &amp; patience · © <span id="yr">2026</span> Janane Kamal</p>
+    <p class="mono foot__small">psst — click the logo five times.</p>
+  </footer>
+  <div class="credit">
+    <a class="credit__logo" href="https://nitrobl4ze.github.io/About-Aditya-Ram-Natarajan/index.html" target="_blank" rel="noopener" aria-label="Studio.NSR — Creative Cuts by ADI">
+      <img src="assets/img/studio-nsr.webp" width="520" height="216" alt="Studio.NSR logo" loading="lazy" />
+    </a>
+    <p class="credit__text">
+      <span>Site made by <b>Studio.NSR</b></span>
+      <span>For more websites, visit <a href="https://nitrobl4ze.github.io/About-Aditya-Ram-Natarajan/index.html" target="_blank" rel="noopener">Studio.NSR ↗</a></span>
+    </p>
+  </div>
+</section>
+
+</main>
+
+<!-- back to top gummy -->
+<button class="totop" id="totop" type="button" aria-label="Back to top" data-cursor="boing">
+  <svg style="color:#ff3ea5"><use href="#i-gummy"/></svg>
+</button>
+
+<!-- toast -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- certificate lightbox -->
+<dialog class="lightbox" id="lightbox" aria-label="Certificate viewer">
+  <button class="lightbox__close" type="button" data-close aria-label="Close">×</button>
+  <button class="lightbox__nav lightbox__nav--prev" type="button" data-prev aria-label="Previous">←</button>
+  <figure class="lightbox__fig">
+    <img id="lbImg" src="" alt="" />
+    <figcaption><b id="lbTitle"></b><span id="lbSub" class="mono"></span></figcaption>
+  </figure>
+  <button class="lightbox__nav lightbox__nav--next" type="button" data-next aria-label="Next">→</button>
+</dialog>
+
+<!-- share sheet -->
+<dialog class="sharesheet" id="sharesheet" aria-label="Share this portfolio">
+  <button class="lightbox__close" type="button" data-close aria-label="Close">×</button>
+  <p class="mono sharesheet__tag">send it to a recruiter, a professor, your mom</p>
+  <h3>Share Janane's portfolio</h3>
+  <div class="sharesheet__link">
+    <input id="shareUrl" type="text" readonly aria-label="Portfolio link" />
+    <button class="btn btn--hot" id="copyLink" type="button">copy</button>
+  </div>
+  <div class="sharesheet__grid">
+    <a id="shWa" target="_blank" rel="noopener" class="shbtn">WhatsApp</a>
+    <a id="shIn" target="_blank" rel="noopener" class="shbtn">LinkedIn</a>
+    <a id="shX" target="_blank" rel="noopener" class="shbtn">X / Twitter</a>
+    <a id="shMail" class="shbtn">Email</a>
+    <button id="shNative" type="button" class="shbtn" hidden>More…</button>
+  </div>
+  <div class="sharesheet__qr">
+    <div id="qr" aria-label="QR code for this portfolio"></div>
+    <div>
+      <p><b>QR code</b> — stick it on your CV, ID card or poster.</p>
+      <button class="link-pill" id="qrDl" type="button">download QR ↓</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="assets/vendor/gsap.min.js" defer></script>
+<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="assets/vendor/lenis.min.js" defer></script>
+<script src="assets/vendor/qrcode.min.js" defer></script>
+<script src="main.js" defer></script>
+</body>
+</html>
